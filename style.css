@@ -1548,6 +1548,8 @@ a.testimonial-name:hover { color: var(--gold); border-color: var(--gold); }
 
 .shop-form { margin-top: auto; }
 .shop-form .btn-primary { width: 100%; }
+.shop-card-body > .btn-primary { margin-top: auto; width: 100%; text-align: center; }
+.shop-card[id] { scroll-margin-top: calc(var(--nav-h) + 1rem); } /* shared links like shop.html#minecraft-pack */
 .shop-consent {
   display: flex; align-items: flex-start; gap: 0.7rem;
   margin: 0.2rem 0 1.3rem;

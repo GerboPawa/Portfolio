@@ -258,7 +258,7 @@
     'meta.title4':     'Shop — Filippo Gerbino',
     'shop.eyebrow':    '// Shop',
     'shop.title':      'Risorse<br/><em>dalla mia scrivania.</em>',
-    'shop.subtitle':   'Guide e strumenti dal mio modo di comporre. I download gratuiti ti arrivano direttamente via email.',
+    'shop.subtitle':   'Guide, strumenti e musica dal mio modo di comporre. Tutto gratis.',
     'shop.free':       'Gratis',
     'shop.p1.format':  'PDF · 2 pagine · in inglese',
     'shop.p1.title':   'Game Music Cheat Sheet',
@@ -266,7 +266,11 @@
     'shop.consent':    'Inviami anche, ogni tanto, email sulle nuove risorse (facoltativo). Puoi disiscriverti quando vuoi. <a href="privacy.html">Privacy</a>',
     'shop.cta':        'Inviami il PDF',
     'shop.success':    "Ci siamo quasi — controlla la casella e clicca il link di conferma: è lì che ricevi il PDF. Non lo vedi? Controlla lo spam.",
-    'shop.note':       'Consegna via email · Niente spam · Disiscrizione con un click',
+    'shop.note':       'I PDF arrivano via email · Niente spam · Disiscrizione con un click',
+    'shop.p2.format':  'ZIP · Java 1.21+',
+    'shop.p2.title':   'Resource pack orchestrale per Minecraft',
+    'shop.p2.desc':    'Wet Hands, Mice on Venus e Sweden riarrangiati per orchestra. Si aggiungono alla musica del gioco senza sostituire gli originali. Metti lo zip nella cartella resourcepacks e attivalo da Opzioni → Pacchetti di risorse.',
+    'shop.p2.cta':     'Scarica il pack',
 
     // 404
     'nf.title': 'Questa pagina non esiste.',
